@@ -62,4 +62,4 @@
 
 见 [NOTICE.md](NOTICE.md)。代码按 MIT 协议；图片和配乐按 CC BY-NC 4.0（可以非商用转载和修改，要注明出处）。
 
-作者：不正常老师。在抖音、B站、视频号、小红书、YouTube 搜「不正常老师」能看到这期视频《给DeepSeek做了一身EVA皮肤》。我送的其他 skill 和提示词都在[资料总目录](https://github.com/changkun831019)。
+作者：不正常老师。在抖音、B站、视频号、小红书、YouTube 搜「不正常老师」能看到这期视频《给DeepSeek做了一身EVA皮肤》。我送的其他 skill 和提示词都在[资料总目录](https://github.com/changkun831019)。新的 skill 会先发在公众号「不正常老师」。
